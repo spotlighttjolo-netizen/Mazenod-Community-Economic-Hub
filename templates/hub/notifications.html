@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="container py-5"><h1>Notifications</h1><div class="panel">{% for n in notifications %}<div class="notification-item"><strong>{{ n.title }}</strong><p>{{ n.message }}</p><small>{{ n.created_at }}</small></div>{% empty %}<p>No notifications yet.</p>{% endfor %}</div></section>{% endblock %}
